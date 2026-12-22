@@ -1,0 +1,187 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "calculation_reference",
+    "position":  {
+                     "x":  20,
+                     "y":  458,
+                     "z":  2400,
+                     "height":  205,
+                     "width":  600,
+                     "tabOrder":  2400
+                 },
+    "visual":  {
+                   "visualType":  "tableEx",
+                   "objects":  {
+                                   "columnHeaders":  [
+                                                         {
+                                                             "properties":  {
+                                                                                "autoSizeColumnWidth":  {"expr":  {"Literal":  {"Value":  "false"}}},
+                                                                                "customColumnWidth":  {"expr":  {"Literal":  {"Value":  "true"}}},
+                                                                                "wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}
+                                                                            }
+                                                         }
+                                                     ],
+                                   "values":  [
+                                                  {"properties":  {"wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}}}
+                                              ],
+                                   "columnWidth":  [
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "180D"}}}}, "selector":  {"metadata":  "KPI_Metadata.Metric"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "420D"}}}}, "selector":  {"metadata":  "KPI_Metadata.DAX Logic"}}
+                                                   ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Metric"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.Metric",
+                                                                                           "nativeQueryRef":  "Metric",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "DAX Logic"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.DAX Logic",
+                                                                                           "nativeQueryRef":  "DAX Logic",
+                                                                                           "active":  true
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Calculation reference\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               },
+    "filterConfig":  {
+                         "filters":  [
+                                         {
+                                             "name":  "kpi_metric_reference_filter",
+                                             "field":  {
+                                                           "Column":  {
+                                                                          "Expression":  {
+                                                                                             "SourceRef":  {
+                                                                                                               "Entity":  "KPI_Metadata"
+                                                                                                           }
+                                                                                         },
+                                                                          "Property":  "Metric"
+                                                                      }
+                                                       },
+                                             "type":  "Categorical",
+                                             "howCreated":  "User",
+                                             "filter":  {
+                                                            "Version":  2,
+                                                            "From":  [
+                                                                         {
+                                                                             "Name":  "k",
+                                                                             "Entity":  "KPI_Metadata",
+                                                                             "Type":  0
+                                                                         }
+                                                                     ],
+                                                            "Where":  [
+                                                                          {
+                                                                              "Condition":  {
+                                                                                                "In":  {
+                                                                                                           "Expressions":  [
+                                                                                                                               {
+                                                                                                                                   "Column":  {
+                                                                                                                                                  "Expression":  {
+                                                                                                                                                                     "SourceRef":  {
+                                                                                                                                                                                       "Source":  "k"
+                                                                                                                                                                                   }
+                                                                                                                                                                 },
+                                                                                                                                                  "Property":  "Metric"
+                                                                                                                                              }
+                                                                                                                               }
+                                                                                                                           ],
+                                                                                                           "Values":  [
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027ROI\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ],
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027Baseline Share\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ],
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027Contribution %\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ],
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027Marginal Revenue\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ],
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027Revenue Lift %\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ],
+                                                                                                                          [
+                                                                                                                              {
+                                                                                                                                  "Literal":  {
+                                                                                                                                                  "Value":  "\u0027Net Gain\u0027"
+                                                                                                                                              }
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                                      ]
+                                                                                                       }
+                                                                                            }
+                                                                          }
+                                                                      ]
+                                                        }
+                                         }
+                                     ]
+                     }
+}

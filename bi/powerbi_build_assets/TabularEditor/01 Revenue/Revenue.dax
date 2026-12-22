@@ -1,0 +1,72 @@
+-- Create these as measures in the Metrics table; Display Folder: 01 Revenue.
+-- Format Total Revenue, Predicted Revenue, Total Media Spend, and attribution
+-- measures as currency; format Prediction Accuracy % and Baseline Share % as percentages.
+
+Total Revenue =
+SUM ( Predictions[Total_Sales] )
+
+Predicted Revenue =
+SUM ( Predictions[Predicted Value] )
+
+Total Media Spend =
+SUM ( Fact_ChannelSpend[Spend] )
+
+Prediction Accuracy % =
+1
+    - DIVIDE (
+        ABS ( [Total Revenue] - [Predicted Revenue] ),
+        [Total Revenue]
+    )
+
+Meta Incremental Revenue =
+SUMX (
+    Predictions,
+    Predictions[Meta Spend] * Predictions[coef_Total_Meta_Spend]
+)
+
+Google Incremental Revenue =
+SUMX (
+    Predictions,
+    Predictions[Google Search Spend]
+        * Predictions[coef_Total_Google_Search_Spend]
+)
+
+YouTube Incremental Revenue =
+SUMX (
+    Predictions,
+    Predictions[YouTube Spend] * Predictions[coef_Total_Youtube_Spend]
+)
+
+Amazon Incremental Revenue =
+SUMX (
+    Predictions,
+    Predictions[Amazon Spend] * Predictions[coef_Total_Amazon_Spend]
+)
+
+TV Incremental Revenue =
+SUMX (
+    Predictions,
+    Predictions[Linear TV Spend]
+        * Predictions[coef_Total_Linear_TV_Spend]
+)
+
+Media Incremental Revenue =
+[Meta Incremental Revenue]
+    + [Google Incremental Revenue]
+    + [YouTube Incremental Revenue]
+    + [Amazon Incremental Revenue]
+    + [TV Incremental Revenue]
+
+Feature Display Revenue =
+SUMX (
+    Predictions,
+    Predictions[Feature & Display ACV]
+        * Predictions[coef_Avg_Feature_&_Display_ACV]
+)
+
+Baseline Revenue =
+[Total Revenue] - [Media Incremental Revenue] - [Feature Display Revenue]
+
+Baseline Share % =
+DIVIDE ( [Baseline Revenue], [Total Revenue] )
+

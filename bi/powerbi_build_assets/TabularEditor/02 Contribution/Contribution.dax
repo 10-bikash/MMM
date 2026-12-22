@@ -1,0 +1,29 @@
+-- Create these as measures in the Metrics table; Display Folder: 02 Contribution.
+-- Format both measures as percentages.
+
+Media Contribution % =
+DIVIDE ( [Media Incremental Revenue], [Total Revenue] )
+
+Incremental Revenue =
+SWITCH (
+    SELECTEDVALUE ( Dim_Channel[Channel] ),
+    "Meta", [Meta Incremental Revenue],
+    "Google Search", [Google Incremental Revenue],
+    "Amazon", [Amazon Incremental Revenue],
+    "YouTube", [YouTube Incremental Revenue],
+    "Linear TV", [TV Incremental Revenue],
+    BLANK ()
+)
+
+Channel Contribution % =
+DIVIDE ( [Incremental Revenue], [Total Revenue] )
+
+Revenue Bridge Value =
+SWITCH (
+    SELECTEDVALUE ( Revenue_Bridge[Component] ),
+    "Baseline Revenue", [Baseline Revenue],
+    "Feature Display Revenue", [Feature Display Revenue],
+    "Media Incremental Revenue", [Media Incremental Revenue],
+    BLANK ()
+)
+

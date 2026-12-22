@@ -1,0 +1,55 @@
+-- Create these as measures in the Metrics table; Display Folder: 05 Rankings.
+
+ROI Rank =
+RANKX (
+    ALL ( Dim_Channel[Channel] ),
+    [Channel ROI],
+    ,
+    DESC,
+    DENSE
+)
+
+Best ROI Channel =
+VAR RankedChannels =
+    ADDCOLUMNS (
+        ALL ( Dim_Channel[Channel] ),
+        "__ROI", CALCULATE ( [Channel ROI] )
+    )
+VAR BestChannel =
+    TOPN (
+        1,
+        RankedChannels,
+        [__ROI], DESC,
+        Dim_Channel[Channel], ASC
+    )
+RETURN
+    CONCATENATEX ( BestChannel, Dim_Channel[Channel], ", " )
+
+Worst ROI Channel =
+VAR RankedChannels =
+    ADDCOLUMNS (
+        ALL ( Dim_Channel[Channel] ),
+        "__ROI", CALCULATE ( [Channel ROI] )
+    )
+VAR WorstChannel =
+    TOPN (
+        1,
+        RankedChannels,
+        [__ROI], ASC,
+        Dim_Channel[Channel], ASC
+    )
+RETURN
+    CONCATENATEX ( WorstChannel, Dim_Channel[Channel], ", " )
+
+Investment Recommendation =
+VAR CurrentROI = [Channel ROI]
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( CurrentROI ), BLANK (),
+        CurrentROI > 1.5, "Scale",
+        CurrentROI >= 1.0, "Increase",
+        CurrentROI >= 0.75, "Maintain",
+        "Review"
+    )
+

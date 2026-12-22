@@ -1,0 +1,76 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "scenario_lift",
+    "position":  {
+                     "x":  630,
+                     "y":  190,
+                     "z":  1700,
+                     "height":  88,
+                     "width":  295,
+                     "tabOrder":  1700
+                 },
+    "visual":  {
+                   "visualType":  "cardVisual",
+                   "objects":  {
+                                   "calloutValue":  [
+                                                        {
+                                                            "properties":  {
+                                                                               "fontSize":  {
+                                                                                                "expr":  {
+                                                                                                             "Literal":  {
+                                                                                                                             "Value":  "24D"
+                                                                                                                         }
+                                                                                                         }
+                                                                                            }
+                                                                           }
+                                                        }
+                                                    ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Data":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Measure":  {
+                                                                                                                       "Expression":  {
+                                                                                                                                          "SourceRef":  {
+                                                                                                                                                            "Entity":  "Metrics"
+                                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                       "Property":  "Revenue Lift %"
+                                                                                                                   }
+                                                                                                   },
+                                                                                         "queryRef":  "Metrics.Revenue Lift %",
+                                                                                         "nativeQueryRef":  "Revenue Lift %",
+                                                                                         "active":  true
+                                                                                     }
+                                                                                 ]
+                                                             }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Revenue lift relative to selected revenue\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

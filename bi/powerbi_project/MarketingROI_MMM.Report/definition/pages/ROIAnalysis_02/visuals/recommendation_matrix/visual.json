@@ -1,0 +1,95 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "recommendation_matrix",
+    "position":  {
+                     "x":  650,
+                     "y":  490,
+                     "z":  2200,
+                     "height":  190,
+                     "width":  610,
+                     "tabOrder":  2200
+                 },
+    "visual":  {
+                   "visualType":  "pivotTable",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Rows":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Column":  {
+                                                                                                                      "Expression":  {
+                                                                                                                                         "SourceRef":  {
+                                                                                                                                                           "Entity":  "Dim_Channel"
+                                                                                                                                                       }
+                                                                                                                                     },
+                                                                                                                      "Property":  "Channel"
+                                                                                                                  }
+                                                                                                   },
+                                                                                         "queryRef":  "Dim_Channel.Channel",
+                                                                                         "nativeQueryRef":  "Channel",
+                                                                                         "active":  true
+                                                                                     }
+                                                                                 ]
+                                                             },
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Measure":  {
+                                                                                                                         "Expression":  {
+                                                                                                                                            "SourceRef":  {
+                                                                                                                                                              "Entity":  "Metrics"
+                                                                                                                                                          }
+                                                                                                                                        },
+                                                                                                                         "Property":  "Channel ROI"
+                                                                                                                     }
+                                                                                                     },
+                                                                                           "queryRef":  "Metrics.Channel ROI",
+                                                                                           "nativeQueryRef":  "Channel ROI",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Measure":  {
+                                                                                                                         "Expression":  {
+                                                                                                                                            "SourceRef":  {
+                                                                                                                                                              "Entity":  "Metrics"
+                                                                                                                                                          }
+                                                                                                                                        },
+                                                                                                                         "Property":  "Investment Recommendation"
+                                                                                                                     }
+                                                                                                     },
+                                                                                           "queryRef":  "Metrics.Investment Recommendation",
+                                                                                           "nativeQueryRef":  "Investment Recommendation",
+                                                                                           "active":  true
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Where should we invest next?\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

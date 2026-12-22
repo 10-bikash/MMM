@@ -1,0 +1,153 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "kpi_glossary",
+    "position":  {
+                     "x":  20,
+                     "y":  102,
+                     "z":  2300,
+                     "height":  340,
+                     "width":  1230,
+                     "tabOrder":  2300
+                 },
+    "visual":  {
+                   "visualType":  "tableEx",
+                   "objects":  {
+                                   "columnHeaders":  [
+                                                         {
+                                                             "properties":  {
+                                                                                "autoSizeColumnWidth":  {"expr":  {"Literal":  {"Value":  "false"}}},
+                                                                                "customColumnWidth":  {"expr":  {"Literal":  {"Value":  "true"}}},
+                                                                                "wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}
+                                                                            }
+                                                         }
+                                                     ],
+                                   "values":  [
+                                                  {
+                                                      "properties":  {
+                                                                         "wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}
+                                                                     }
+                                                  }
+                                              ],
+                                   "columnWidth":  [
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "150D"}}}}, "selector":  {"metadata":  "KPI_Metadata.Metric"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "250D"}}}}, "selector":  {"metadata":  "KPI_Metadata.Business Meaning"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "390D"}}}}, "selector":  {"metadata":  "KPI_Metadata.DAX Logic"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "205D"}}}}, "selector":  {"metadata":  "KPI_Metadata.Interpretation"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "235D"}}}}, "selector":  {"metadata":  "KPI_Metadata.Decision Usage"}}
+                                                   ],
+                                   "grid":  [
+                                                {
+                                                    "properties":  {
+                                                                       "rowPadding":  {"expr":  {"Literal":  {"Value":  "3D"}}}
+                                                                   }
+                                                }
+                                            ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Metric"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.Metric",
+                                                                                           "nativeQueryRef":  "Metric",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Business Meaning"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.Business Meaning",
+                                                                                           "nativeQueryRef":  "Business Meaning",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "DAX Logic"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.DAX Logic",
+                                                                                           "nativeQueryRef":  "DAX Logic",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Interpretation"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.Interpretation",
+                                                                                           "nativeQueryRef":  "Interpretation",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "KPI_Metadata"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Decision Usage"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "KPI_Metadata.Decision Usage",
+                                                                                           "nativeQueryRef":  "Decision Usage",
+                                                                                           "active":  true
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027KPI glossary\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

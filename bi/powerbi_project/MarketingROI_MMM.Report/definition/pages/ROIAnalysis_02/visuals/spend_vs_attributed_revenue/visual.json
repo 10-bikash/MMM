@@ -1,0 +1,95 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "spend_vs_attributed_revenue",
+    "position":  {
+                     "x":  650,
+                     "y":  292,
+                     "z":  2000,
+                     "height":  190,
+                     "width":  610,
+                     "tabOrder":  2000
+                 },
+    "visual":  {
+                   "visualType":  "clusteredColumnChart",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Category":  {
+                                                                     "projections":  [
+                                                                                         {
+                                                                                             "field":  {
+                                                                                                           "Column":  {
+                                                                                                                          "Expression":  {
+                                                                                                                                             "SourceRef":  {
+                                                                                                                                                               "Entity":  "Dim_Channel"
+                                                                                                                                                           }
+                                                                                                                                         },
+                                                                                                                          "Property":  "Channel"
+                                                                                                                      }
+                                                                                                       },
+                                                                                             "queryRef":  "Dim_Channel.Channel",
+                                                                                             "nativeQueryRef":  "Channel",
+                                                                                             "active":  true
+                                                                                         }
+                                                                                     ]
+                                                                 },
+                                                    "Y":  {
+                                                              "projections":  [
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Measure":  {
+                                                                                                                    "Expression":  {
+                                                                                                                                       "SourceRef":  {
+                                                                                                                                                         "Entity":  "Metrics"
+                                                                                                                                                     }
+                                                                                                                                   },
+                                                                                                                    "Property":  "Channel Spend"
+                                                                                                                }
+                                                                                                },
+                                                                                      "queryRef":  "Metrics.Channel Spend",
+                                                                                      "nativeQueryRef":  "Channel Spend",
+                                                                                      "active":  true
+                                                                                  },
+                                                                                  {
+                                                                                      "field":  {
+                                                                                                    "Measure":  {
+                                                                                                                    "Expression":  {
+                                                                                                                                       "SourceRef":  {
+                                                                                                                                                         "Entity":  "Metrics"
+                                                                                                                                                     }
+                                                                                                                                   },
+                                                                                                                    "Property":  "Incremental Revenue"
+                                                                                                                }
+                                                                                                },
+                                                                                      "queryRef":  "Metrics.Incremental Revenue",
+                                                                                      "nativeQueryRef":  "Incremental Revenue",
+                                                                                      "active":  true
+                                                                                  }
+                                                                              ]
+                                                          }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027How much did we spend and what revenue was attributed?\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

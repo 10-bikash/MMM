@@ -1,0 +1,136 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "additional_budget_slicer",
+    "position":  {
+                     "x":  810,
+                     "y":  98,
+                     "z":  1400,
+                     "height":  80,
+                     "width":  450,
+                     "tabOrder":  1400
+                 },
+    "visual":  {
+                   "visualType":  "slicer",
+                   "query":  {
+                                 "queryState":  {
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "AdditionalBudget"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Additional Budget"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "AdditionalBudget.Additional Budget",
+                                                                                           "nativeQueryRef":  "Additional Budget",
+                                                                                           "active":  true
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                }
+                             },
+                   "objects":  {
+                                   "data":  [
+                                                {
+                                                    "properties":  {
+                                                                       "mode":  {
+                                                                                    "expr":  {
+                                                                                                 "Literal":  {
+                                                                                                                 "Value":  "\u0027Dropdown\u0027"
+                                                                                                             }
+                                                                                             }
+                                                                                }
+                                                                   }
+                                                }
+                                            ],
+                                   "selection":  [
+                                                     {
+                                                         "properties":  {
+                                                                            "singleSelect":  {
+                                                                                                 "expr":  {
+                                                                                                              "Literal":  {
+                                                                                                                              "Value":  "true"
+                                                                                                                          }
+                                                                                                          }
+                                                                                             }
+                                                                        }
+                                                     }
+                                                 ],
+                                   "general":  [
+                                                   {
+                                                       "properties":  {
+                                                                          "filter":  {
+                                                                                         "filter":  {
+                                                                                                        "Version":  2,
+                                                                                                        "From":  [
+                                                                                                                     {
+                                                                                                                         "Name":  "b",
+                                                                                                                         "Entity":  "AdditionalBudget",
+                                                                                                                         "Type":  0
+                                                                                                                     }
+                                                                                                                 ],
+                                                                                                        "Where":  [
+                                                                                                                      {
+                                                                                                                          "Condition":  {
+                                                                                                                                            "In":  {
+                                                                                                                                                       "Expressions":  [
+                                                                                                                                                                           {
+                                                                                                                                                                               "Column":  {
+                                                                                                                                                                                              "Expression":  {
+                                                                                                                                                                                                                 "SourceRef":  {
+                                                                                                                                                                                                                                   "Source":  "b"
+                                                                                                                                                                                                                               }
+                                                                                                                                                                                                             },
+                                                                                                                                                                                              "Property":  "Additional Budget"
+                                                                                                                                                                                          }
+                                                                                                                                                                           }
+                                                                                                                                                                       ],
+                                                                                                                                                       "Values":  [
+                                                                                                                                                                      [
+                                                                                                                                                                          {
+                                                                                                                                                                              "Literal":  {
+                                                                                                                                                                                              "Value":  "100000L"
+                                                                                                                                                                                          }
+                                                                                                                                                                          }
+                                                                                                                                                                      ]
+                                                                                                                                                                  ]
+                                                                                                                                                   }
+                                                                                                                                        }
+                                                                                                                      }
+                                                                                                                  ]
+                                                                                                    }
+                                                                                     }
+                                                                      }
+                                                   }
+                                               ]
+                               },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Additional budget (default $100,000)\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

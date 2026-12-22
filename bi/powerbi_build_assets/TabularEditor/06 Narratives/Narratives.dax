@@ -1,0 +1,18 @@
+-- Create these as measures in the Metrics table; Display Folder: 06 Narratives.
+
+Executive Narrative =
+VAR RevenueText = FORMAT ( [Total Revenue], "$#,##0" )
+VAR MediaShareText = FORMAT ( [Media Contribution %], "0.0%" )
+VAR BaselineShareText = FORMAT ( [Baseline Share %], "0.0%" )
+VAR BestChannel = [Best ROI Channel]
+RETURN
+    "Total revenue was "
+        & RevenueText
+        & ". Media contributed "
+        & MediaShareText
+        & " of revenue. The highest-ROI channel was "
+        & COALESCE ( BestChannel, "not available" )
+        & "; baseline represented "
+        & BaselineShareText
+        & "."
+

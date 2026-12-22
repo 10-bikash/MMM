@@ -1,0 +1,94 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "assumptions",
+    "position":  {
+                     "x":  645,
+                     "y":  458,
+                     "z":  2500,
+                     "height":  205,
+                     "width":  610,
+                     "tabOrder":  2500
+                 },
+    "visual":  {
+                   "visualType":  "tableEx",
+                   "objects":  {
+                                   "columnHeaders":  [
+                                                         {
+                                                             "properties":  {
+                                                                                "autoSizeColumnWidth":  {"expr":  {"Literal":  {"Value":  "false"}}},
+                                                                                "customColumnWidth":  {"expr":  {"Literal":  {"Value":  "true"}}},
+                                                                                "wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}
+                                                                            }
+                                                         }
+                                                     ],
+                                   "values":  [
+                                                  {"properties":  {"wordWrap":  {"expr":  {"Literal":  {"Value":  "true"}}}}}
+                                              ],
+                                   "columnWidth":  [
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "180D"}}}}, "selector":  {"metadata":  "Model_Assumptions.Assumption"}},
+                                                       {"properties":  {"value":  {"expr":  {"Literal":  {"Value":  "430D"}}}}, "selector":  {"metadata":  "Model_Assumptions.Statement"}}
+                                                   ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Values":  {
+                                                                   "projections":  [
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "Model_Assumptions"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Assumption"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "Model_Assumptions.Assumption",
+                                                                                           "nativeQueryRef":  "Assumption",
+                                                                                           "active":  true
+                                                                                       },
+                                                                                       {
+                                                                                           "field":  {
+                                                                                                         "Column":  {
+                                                                                                                        "Expression":  {
+                                                                                                                                           "SourceRef":  {
+                                                                                                                                                             "Entity":  "Model_Assumptions"
+                                                                                                                                                         }
+                                                                                                                                       },
+                                                                                                                        "Property":  "Statement"
+                                                                                                                    }
+                                                                                                     },
+                                                                                           "queryRef":  "Model_Assumptions.Statement",
+                                                                                           "nativeQueryRef":  "Statement",
+                                                                                           "active":  true
+                                                                                       }
+                                                                                   ]
+                                                               }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Model assumptions\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

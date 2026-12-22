@@ -1,0 +1,76 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "scenario_roi",
+    "position":  {
+                     "x":  935,
+                     "y":  190,
+                     "z":  1800,
+                     "height":  88,
+                     "width":  315,
+                     "tabOrder":  1800
+                 },
+    "visual":  {
+                   "visualType":  "cardVisual",
+                   "objects":  {
+                                   "calloutValue":  [
+                                                        {
+                                                            "properties":  {
+                                                                               "fontSize":  {
+                                                                                                "expr":  {
+                                                                                                             "Literal":  {
+                                                                                                                             "Value":  "24D"
+                                                                                                                         }
+                                                                                                         }
+                                                                                            }
+                                                                           }
+                                                        }
+                                                    ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Data":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Measure":  {
+                                                                                                                       "Expression":  {
+                                                                                                                                          "SourceRef":  {
+                                                                                                                                                            "Entity":  "Metrics"
+                                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                       "Property":  "Selected ROI"
+                                                                                                                   }
+                                                                                                   },
+                                                                                         "queryRef":  "Metrics.Selected ROI",
+                                                                                         "nativeQueryRef":  "Selected ROI",
+                                                                                         "active":  true
+                                                                                     }
+                                                                                 ]
+                                                             }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027Selected channel ROI\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

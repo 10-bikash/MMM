@@ -1,0 +1,41 @@
+{
+  "name": "MarketingROI Executive",
+  "dataColors": [
+    "#0D3B66",
+    "#1B9AAA",
+    "#2E8B57",
+    "#E76F51",
+    "#6C8EAD",
+    "#7A5195",
+    "#F2C14E",
+    "#5B6770"
+  ],
+  "background": "#F8F9FA",
+  "foreground": "#0D3B66",
+  "tableAccent": "#1B9AAA",
+  "good": "#2E8B57",
+  "neutral": "#E76F51",
+  "bad": "#E76F51",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 26,
+      "color": "#0D3B66"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#0D3B66"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#0D3B66"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#5B6770"
+    }
+  }
+}

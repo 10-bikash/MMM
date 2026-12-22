@@ -1,0 +1,21 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temp files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Power BI local cache / temp files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.bak

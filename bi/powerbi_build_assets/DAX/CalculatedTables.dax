@@ -1,0 +1,68 @@
+-- Create each expression below as a separate calculated table.
+
+Dim_Date =
+VAR MinDate =
+    MINX ( ALL ( Predictions ), Predictions[Date] )
+VAR MaxDate =
+    MAXX ( ALL ( Predictions ), Predictions[Date] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( MinDate, MaxDate ),
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+        "MonthNumber", MONTH ( [Date] ),
+        "MonthName", FORMAT ( [Date], "MMM" ),
+        "YearMonth", FORMAT ( [Date], "yyyy-MM" ),
+        "MonthStart", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "MonthEnd", EOMONTH ( [Date], 0 )
+    )
+
+InvestmentChannel =
+DATATABLE (
+    "Channel", STRING,
+    {
+        { "Meta" },
+        { "Google Search" },
+        { "Amazon" },
+        { "YouTube" },
+        { "Linear TV" }
+    }
+)
+
+AdditionalBudget =
+SELECTCOLUMNS (
+    GENERATESERIES ( 0, 1000000, 10000 ),
+    "Additional Budget", [Value]
+)
+
+Revenue_Bridge =
+DATATABLE (
+    "Component", STRING,
+    "SortOrder", INTEGER,
+    {
+        { "Baseline Revenue", 1 },
+        { "Feature Display Revenue", 2 },
+        { "Media Incremental Revenue", 3 }
+    }
+)
+
+Model_Assumptions =
+DATATABLE (
+    "Assumption", STRING,
+    "Statement", STRING,
+    {
+        { "Dataset", "Synthetic dataset used for proof of concept." },
+        { "Model", "OLS model is linear." },
+        { "Adstock", "No adstock applied." },
+        { "Saturation", "No saturation applied." },
+        { "ROI", "ROI equals the model coefficient." },
+        { "Scenario", "Scenario planner assumes constant marginal return." },
+        { "Use", "Results are directional and suitable for POC use." }
+    }
+)
+
+Metrics =
+DATATABLE (
+    "Placeholder", INTEGER,
+    { { 1 } }
+)

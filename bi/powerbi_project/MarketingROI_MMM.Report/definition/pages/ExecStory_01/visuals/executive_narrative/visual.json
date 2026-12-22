@@ -1,0 +1,76 @@
+{
+    "$schema":  "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+    "name":  "executive_narrative",
+    "position":  {
+                     "x":  20,
+                     "y":  476,
+                     "z":  1000,
+                     "height":  160,
+                     "width":  1230,
+                     "tabOrder":  1000
+                 },
+    "visual":  {
+                   "visualType":  "cardVisual",
+                   "objects":  {
+                                   "calloutValue":  [
+                                                        {
+                                                            "properties":  {
+                                                                               "fontSize":  {
+                                                                                                "expr":  {
+                                                                                                             "Literal":  {
+                                                                                                                             "Value":  "14D"
+                                                                                                                         }
+                                                                                                         }
+                                                                                            }
+                                                                           }
+                                                        }
+                                                    ]
+                               },
+                   "query":  {
+                                 "queryState":  {
+                                                    "Data":  {
+                                                                 "projections":  [
+                                                                                     {
+                                                                                         "field":  {
+                                                                                                       "Measure":  {
+                                                                                                                       "Expression":  {
+                                                                                                                                          "SourceRef":  {
+                                                                                                                                                            "Entity":  "Metrics"
+                                                                                                                                                        }
+                                                                                                                                      },
+                                                                                                                       "Property":  "Executive Narrative"
+                                                                                                                   }
+                                                                                                   },
+                                                                                         "queryRef":  "Metrics.Executive Narrative",
+                                                                                         "nativeQueryRef":  "Executive Narrative",
+                                                                                         "active":  true
+                                                                                     }
+                                                                                 ]
+                                                             }
+                                                }
+                             },
+                   "visualContainerObjects":  {
+                                                  "title":  [
+                                                                {
+                                                                    "properties":  {
+                                                                                       "show":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "true"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                },
+                                                                                       "text":  {
+                                                                                                    "expr":  {
+                                                                                                                 "Literal":  {
+                                                                                                                                 "Value":  "\u0027What is the business takeaway?\u0027"
+                                                                                                                             }
+                                                                                                             }
+                                                                                                }
+                                                                                   }
+                                                                }
+                                                            ]
+                                              },
+                   "drillFilterOtherVisuals":  true
+               }
+}

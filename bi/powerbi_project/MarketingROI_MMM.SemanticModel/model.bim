@@ -1,0 +1,1246 @@
+{
+    "name":  "MarketingROI_MMM",
+    "compatibilityLevel":  1600,
+    "model":  {
+                  "culture":  "en-US",
+                  "defaultMode":  "import",
+                  "dataAccessOptions":  {
+                                            "legacyRedirects":  true,
+                                            "returnErrorValuesAsNull":  true
+                                        },
+                  "defaultPowerBIDataSourceVersion":  "powerBI_V3",
+                  "sourceQueryCulture":  "en-US",
+                  "dataSources":  [
+
+                                  ],
+                  "tables":  [
+                                 {
+                                     "name":  "Predictions",
+                                     "lineageTag":  "9dee968b-7e87-41f7-8a7d-0784e8075041",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Date",
+                                                         "dataType":  "dateTime",
+                                                         "sourceColumn":  "Date",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "a3626aa3-1ff0-4028-97a4-822f14045dbe",
+                                                         "formatString":  "Short Date",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "DMA",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "DMA",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "4c99fac2-b094-4c98-8b0e-24abe8b28d49",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "Total_Sales",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Total_Sales",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "5e877005-d4e6-4d83-b38d-f3b9314acec9",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "Total_Unit_Sales",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Total_Unit_Sales",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "a93cbe9b-f81c-445d-9e25-87dbd5356fa5"
+                                                     },
+                                                     {
+                                                         "name":  "Avg_Promotional_Price",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Avg_Promotional_Price",
+                                                         "summarizeBy":  "average",
+                                                         "lineageTag":  "ce2d1b37-b5d2-4c6a-9107-89c63d75b575",
+                                                         "formatString":  "$#,0.00"
+                                                     },
+                                                     {
+                                                         "name":  "Avg_Weighted_Distribution",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Avg_Weighted_Distribution",
+                                                         "summarizeBy":  "average",
+                                                         "lineageTag":  "a59bfa33-bde9-4c3b-85fa-2584a0cfb133"
+                                                     },
+                                                     {
+                                                         "name":  "Feature \u0026 Display ACV",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Feature \u0026 Display ACV",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "604155d1-bf36-4538-ad23-cea1ec3a01c7"
+                                                     },
+                                                     {
+                                                         "name":  "Meta Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Meta Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "cf3a83a4-72d3-41b6-89b2-dbb41addacc6",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "Google Search Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Google Search Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "f03d62e0-33a5-4773-8c5e-107123355aed",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "YouTube Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "YouTube Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "831556b4-c131-4b52-b72e-865c9b1d4e81",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "Amazon Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Amazon Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "689b655e-69df-4e9c-8359-e1ecbb85805d",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "Linear TV Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Linear TV Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "04751e01-adc4-4ff4-b96f-e21e012f774a",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     },
+                                                     {
+                                                         "name":  "Avg_Temperature",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Avg_Temperature",
+                                                         "summarizeBy":  "average",
+                                                         "lineageTag":  "8595f9b2-685e-4800-93e1-c014db54d235"
+                                                     },
+                                                     {
+                                                         "name":  "Holiday_Flag",
+                                                         "dataType":  "int64",
+                                                         "sourceColumn":  "Holiday_Flag",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "e9ad09b3-dac1-48eb-be5a-0b9b3c104c10"
+                                                     },
+                                                     {
+                                                         "name":  "Month",
+                                                         "dataType":  "int64",
+                                                         "sourceColumn":  "Month",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "c04df8ea-5426-4e80-9138-a2cfeb8e72fb",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_const",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_const",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "0dfefe89-6195-46c3-ba00-2b607ca6f726",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Avg_Feature_\u0026_Display_ACV",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Avg_Feature_\u0026_Display_ACV",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "b53ba2cd-6a26-4177-b3f0-f91ba239f92f",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Total_Meta_Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Total_Meta_Spend",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "4f150039-9745-4196-acfd-fec92ef44fbd",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Total_Google_Search_Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Total_Google_Search_Spend",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "56c266c2-2e35-45d8-982c-a1bea41c65c5",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Total_Youtube_Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Total_Youtube_Spend",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "3d670eba-6221-4892-b025-5462db662d52",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Total_Amazon_Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Total_Amazon_Spend",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "54563eab-70a0-494e-8dce-9d667001dd4b",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Total_Linear_TV_Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Total_Linear_TV_Spend",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "37635c38-20ef-4beb-a66a-4729c9fad3d9",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_DMA_501_NYC",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_DMA_501_NYC",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "30c4572e-2083-47e1-aa36-e408c468c54c",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_DMA_803_LA",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_DMA_803_LA",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "c74e6028-1490-4ad2-a3e2-d2e19a9bf3f1",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_2",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_2",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "8dc4d24d-7862-4568-9767-704d48003fdb",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_3",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_3",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "c1245946-e1b6-45a7-9fde-e4396447a09c",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_4",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_4",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "7f60b0f0-c50b-40c0-af2b-97528f732fcc",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_5",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_5",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "4e7152cf-b739-499c-8986-6bef764c5919",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_7",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_7",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "24709720-1f71-44e3-b3af-965f7dfd157f",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_8",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_8",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "40b850ab-b096-4796-9b78-3cb187a0f188",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_9",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_9",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "b1f69382-f1fe-4044-8263-693522fcd2a5",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_10",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_10",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "a62d5688-ddd5-48f8-b7d4-4670cf633d82",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_11",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_11",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "f0366196-5bd8-43e1-a54d-310dba351fa5",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "coef_Month_12",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "coef_Month_12",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "bc5681a8-2860-4e95-861b-cf0aeed6b117",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "Predicted Value",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Predicted Value",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "7e277eb0-c128-48c3-8e0c-b60525f3b833",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Predictions",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    SourcePath = \"C:\\path\\to\\MMM\\data\\outputs\\OLS_5_Predictions.xlsx\",",
+                                                                                              "    Workbook = Excel.Workbook(File.Contents(SourcePath), null, true),",
+                                                                                              "    PredictionsSheet = Workbook{[Item = \"Predictions\", Kind = \"Sheet\"]}[Data],",
+                                                                                              "    PromotedHeaders = Table.PromoteHeaders(PredictionsSheet, [PromoteAllScalars = true]),",
+                                                                                              "    RenamedColumns = Table.RenameColumns(",
+                                                                                              "        PromotedHeaders,",
+                                                                                              "        {",
+                                                                                              "            {\"week_end_date\", \"Date\"},",
+                                                                                              "            {\"dma_code\", \"DMA\"},",
+                                                                                              "            {\"Avg_Feature_\u0026_Display_ACV\", \"Feature \u0026 Display ACV\"},",
+                                                                                              "            {\"Total_Meta_Spend\", \"Meta Spend\"},",
+                                                                                              "            {\"Total_Google_Search_Spend\", \"Google Search Spend\"},",
+                                                                                              "            {\"Total_Youtube_Spend\", \"YouTube Spend\"},",
+                                                                                              "            {\"Total_Amazon_Spend\", \"Amazon Spend\"},",
+                                                                                              "            {\"Total_Linear_TV_Spend\", \"Linear TV Spend\"}",
+                                                                                              "        },",
+                                                                                              "        MissingField.Error",
+                                                                                              "    ),",
+                                                                                              "    ConvertedDate = Table.TransformColumns(",
+                                                                                              "        RenamedColumns,",
+                                                                                              "        {{\"Date\", each Date.From(_), type date}}",
+                                                                                              "    ),",
+                                                                                              "    TypedColumns = Table.TransformColumnTypes(",
+                                                                                              "        ConvertedDate,",
+                                                                                              "        {",
+                                                                                              "            {\"DMA\", type text},",
+                                                                                              "            {\"Total_Sales\", type number},",
+                                                                                              "            {\"Total_Unit_Sales\", type number},",
+                                                                                              "            {\"Avg_Promotional_Price\", type number},",
+                                                                                              "            {\"Avg_Weighted_Distribution\", type number},",
+                                                                                              "            {\"Feature \u0026 Display ACV\", type number},",
+                                                                                              "            {\"Meta Spend\", type number},",
+                                                                                              "            {\"Google Search Spend\", type number},",
+                                                                                              "            {\"YouTube Spend\", type number},",
+                                                                                              "            {\"Amazon Spend\", type number},",
+                                                                                              "            {\"Linear TV Spend\", type number},",
+                                                                                              "            {\"Avg_Temperature\", type number},",
+                                                                                              "            {\"Holiday_Flag\", Int64.Type},",
+                                                                                              "            {\"Month\", Int64.Type},",
+                                                                                              "            {\"coef_const\", type number},",
+                                                                                              "            {\"coef_Avg_Feature_\u0026_Display_ACV\", type number},",
+                                                                                              "            {\"coef_Total_Meta_Spend\", type number},",
+                                                                                              "            {\"coef_Total_Google_Search_Spend\", type number},",
+                                                                                              "            {\"coef_Total_Youtube_Spend\", type number},",
+                                                                                              "            {\"coef_Total_Amazon_Spend\", type number},",
+                                                                                              "            {\"coef_Total_Linear_TV_Spend\", type number},",
+                                                                                              "            {\"coef_DMA_501_NYC\", type number},",
+                                                                                              "            {\"coef_DMA_803_LA\", type number},",
+                                                                                              "            {\"coef_Month_2\", type number},",
+                                                                                              "            {\"coef_Month_3\", type number},",
+                                                                                              "            {\"coef_Month_4\", type number},",
+                                                                                              "            {\"coef_Month_5\", type number},",
+                                                                                              "            {\"coef_Month_7\", type number},",
+                                                                                              "            {\"coef_Month_8\", type number},",
+                                                                                              "            {\"coef_Month_9\", type number},",
+                                                                                              "            {\"coef_Month_10\", type number},",
+                                                                                              "            {\"coef_Month_11\", type number},",
+                                                                                              "            {\"coef_Month_12\", type number},",
+                                                                                              "            {\"Predicted Value\", type number}",
+                                                                                              "        },",
+                                                                                              "        \"en-US\"",
+                                                                                              "    )",
+                                                                                              "in",
+                                                                                              "    TypedColumns"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Fact_ChannelSpend",
+                                     "lineageTag":  "1e0c4ec7-ced8-4755-8731-efbf60b5d0d2",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Date",
+                                                         "dataType":  "dateTime",
+                                                         "sourceColumn":  "Date",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "6a1b778b-0571-4f59-a995-2c97829656fd",
+                                                         "formatString":  "Short Date",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "DMA",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "DMA",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "7a82ffdc-ece7-4a10-afa2-4ab089e0c86e",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "Channel",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Channel",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "31d9daf0-76ef-41d8-80df-f28d0b664128",
+                                                         "isHidden":  true
+                                                     },
+                                                     {
+                                                         "name":  "Spend",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Spend",
+                                                         "summarizeBy":  "sum",
+                                                         "lineageTag":  "13ab5fec-6e44-4fa3-8782-9127f038b1c6",
+                                                         "formatString":  "$#,0;($#,0);-"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Fact_ChannelSpend",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Source = Predictions,",
+                                                                                              "    SelectedColumns = Table.SelectColumns(",
+                                                                                              "        Source,",
+                                                                                              "        {",
+                                                                                              "            \"Date\",",
+                                                                                              "            \"DMA\",",
+                                                                                              "            \"Meta Spend\",",
+                                                                                              "            \"Google Search Spend\",",
+                                                                                              "            \"YouTube Spend\",",
+                                                                                              "            \"Amazon Spend\",",
+                                                                                              "            \"Linear TV Spend\"",
+                                                                                              "        }",
+                                                                                              "    ),",
+                                                                                              "    ChannelNames = Table.RenameColumns(",
+                                                                                              "        SelectedColumns,",
+                                                                                              "        {",
+                                                                                              "            {\"Meta Spend\", \"Meta\"},",
+                                                                                              "            {\"Google Search Spend\", \"Google Search\"},",
+                                                                                              "            {\"YouTube Spend\", \"YouTube\"},",
+                                                                                              "            {\"Amazon Spend\", \"Amazon\"},",
+                                                                                              "            {\"Linear TV Spend\", \"Linear TV\"}",
+                                                                                              "        }",
+                                                                                              "    ),",
+                                                                                              "    UnpivotedSpend = Table.UnpivotOtherColumns(",
+                                                                                              "        ChannelNames,",
+                                                                                              "        {\"Date\", \"DMA\"},",
+                                                                                              "        \"Channel\",",
+                                                                                              "        \"Spend\"",
+                                                                                              "    ),",
+                                                                                              "    TypedColumns = Table.TransformColumnTypes(",
+                                                                                              "        UnpivotedSpend,",
+                                                                                              "        {",
+                                                                                              "            {\"Date\", type date},",
+                                                                                              "            {\"DMA\", type text},",
+                                                                                              "            {\"Channel\", type text},",
+                                                                                              "            {\"Spend\", type number}",
+                                                                                              "        },",
+                                                                                              "        \"en-US\"",
+                                                                                              "    ),",
+                                                                                              "    ReorderedColumns = Table.ReorderColumns(",
+                                                                                              "        TypedColumns,",
+                                                                                              "        {\"Date\", \"DMA\", \"Channel\", \"Spend\"}",
+                                                                                              "    )",
+                                                                                              "in",
+                                                                                              "    ReorderedColumns"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Dim_Date",
+                                     "lineageTag":  "fb979c03-3807-4cc0-97ec-06be42436422",
+                                     "columns":  [
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "Date",
+                                                         "dataType":  "dateTime",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[Date]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "36ce58af-4b38-4d14-901a-02c45c2c902b",
+                                                         "formatString":  "Short Date"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "Year",
+                                                         "dataType":  "int64",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[Year]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "6ee456fa-4fcb-4632-b63d-2bc053f6c481"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "Quarter",
+                                                         "dataType":  "string",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[Quarter]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "e952c472-c004-41d0-9c7f-e1c66234eac5"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "MonthNumber",
+                                                         "dataType":  "int64",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[MonthNumber]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "233d8bad-cc53-419d-b9b3-18857e33b6e1"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "MonthName",
+                                                         "dataType":  "string",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[MonthName]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "6cd489f4-ed08-4901-9e28-e3422e4396d3",
+                                                         "sortByColumn":  "MonthNumber"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "YearMonth",
+                                                         "dataType":  "string",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[YearMonth]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "0103a46d-a79a-4bd3-9abd-d6cc7cadf239",
+                                                         "sortByColumn":  "MonthStart"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "MonthStart",
+                                                         "dataType":  "dateTime",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[MonthStart]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "e95e5fea-636f-4567-a64d-42811a6dede9",
+                                                         "formatString":  "Short Date"
+                                                     },
+                                                     {
+                                                         "type":  "calculatedTableColumn",
+                                                         "name":  "MonthEnd",
+                                                         "dataType":  "dateTime",
+                                                         "isNameInferred":  true,
+                                                         "isDataTypeInferred":  true,
+                                                         "sourceColumn":  "[MonthEnd]",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "2e2121f1-2be0-4687-ae1b-93f5349d74db",
+                                                         "formatString":  "Short Date"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Dim_Date",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "VAR MinDate = MINX ( ALL ( Predictions ), Predictions[Date] )\nVAR MaxDate = MAXX ( ALL ( Predictions ), Predictions[Date] )\nRETURN\n    ADDCOLUMNS (\n        CALENDAR ( MinDate, MaxDate ),\n        \"Year\", YEAR ( [Date] ),\n        \"Quarter\", \"Q\" \u0026 FORMAT ( [Date], \"Q\" ),\n        \"MonthNumber\", MONTH ( [Date] ),\n        \"MonthName\", FORMAT ( [Date], \"MMM\" ),\n        \"YearMonth\", FORMAT ( [Date], \"yyyy-MM\" ),\n        \"MonthStart\", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),\n        \"MonthEnd\", EOMONTH ( [Date], 0 )\n    )"
+                                                                       }
+                                                        }
+                                                    ],
+                                     "annotations":  [
+                                                         {
+                                                             "name":  "PBI_DateTable",
+                                                             "value":  "{\"isDateTable\":true,\"dateColumn\":\"Date\"}"
+                                                         }
+                                                     ]
+                                 },
+                                 {
+                                     "name":  "Dim_DMA",
+                                     "lineageTag":  "b12e8058-cb93-48c2-a798-f20229fff4a1",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "DMA",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "DMA",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "22d18c31-f81d-4a3e-8366-bd52ff1e18cd"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Dim_DMA",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Source = Predictions,",
+                                                                                              "    SelectedColumns = Table.SelectColumns(Source, {\"DMA\"}),",
+                                                                                              "    DistinctDMA = Table.Distinct(SelectedColumns),",
+                                                                                              "    SortedDMA = Table.Sort(DistinctDMA, {{\"DMA\", Order.Ascending}})",
+                                                                                              "in",
+                                                                                              "    SortedDMA"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Dim_Channel",
+                                     "lineageTag":  "8ea4e201-36a2-4615-a074-836f89dbd4f1",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Channel",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Channel",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "6d0bb633-ce8f-4b9c-a6aa-bedbfb2187e1",
+                                                         "sortByColumn":  "SortOrder"
+                                                     },
+                                                     {
+                                                         "name":  "ROI_Coefficient",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "ROI_Coefficient",
+                                                         "summarizeBy":  "average",
+                                                         "lineageTag":  "d152de7a-40f9-42d0-bc3f-0ad0e79fbfe8",
+                                                         "formatString":  "0.000"
+                                                     },
+                                                     {
+                                                         "name":  "SortOrder",
+                                                         "dataType":  "int64",
+                                                         "sourceColumn":  "SortOrder",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "8fe25116-1e0f-4618-bbd0-22db9a49263a",
+                                                         "isHidden":  true
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Dim_Channel",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Source = #table(",
+                                                                                              "        type table [",
+                                                                                              "            Channel = text,",
+                                                                                              "            ROI_Coefficient = number,",
+                                                                                              "            SortOrder = Int64.Type",
+                                                                                              "        ],",
+                                                                                              "        {",
+                                                                                              "            {\"Meta\", 1.10886205, 1},",
+                                                                                              "            {\"Google Search\", 2.20726772, 2},",
+                                                                                              "            {\"Amazon\", 1.31862620, 3},",
+                                                                                              "            {\"YouTube\", 0.54749233, 4},",
+                                                                                              "            {\"Linear TV\", 0.41209042, 5}",
+                                                                                              "        }",
+                                                                                              "    )",
+                                                                                              "in",
+                                                                                              "    Source"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "InvestmentChannel",
+                                     "lineageTag":  "e2224471-298f-4dcc-882f-9511fc3a9b67",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Channel",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Channel",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "7d111537-c17f-4964-98e1-c2d7467fdfd8"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "InvestmentChannel",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "DATATABLE (\n    \"Channel\", STRING,\n    {\n        { \"Meta\" },\n        { \"Google Search\" },\n        { \"Amazon\" },\n        { \"YouTube\" },\n        { \"Linear TV\" }\n    }\n)"
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "AdditionalBudget",
+                                     "lineageTag":  "fdba1044-e5e0-4d6c-8813-2503480aa26f",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Additional Budget",
+                                                         "dataType":  "double",
+                                                         "sourceColumn":  "Additional Budget",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "36a282be-2587-44a4-8238-c91666ea9165",
+                                                         "formatString":  "$#,0"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "AdditionalBudget",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "SELECTCOLUMNS (\n    GENERATESERIES ( 0, 1000000, 10000 ),\n    \"Additional Budget\", [Value]\n)"
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Revenue_Bridge",
+                                     "lineageTag":  "bd0027ad-f9e1-4427-ab24-f99d0049466d",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Component",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Component",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "efc13746-d769-4ca1-a026-0b932d551225",
+                                                         "sortByColumn":  "SortOrder"
+                                                     },
+                                                     {
+                                                         "name":  "SortOrder",
+                                                         "dataType":  "int64",
+                                                         "sourceColumn":  "SortOrder",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "71291d78-87b2-4404-b935-13ce668c8d02",
+                                                         "isHidden":  true
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Revenue_Bridge",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "DATATABLE (\n    \"Component\", STRING,\n    \"SortOrder\", INTEGER,\n    {\n        { \"Baseline Revenue\", 1 },\n        { \"Feature Display Revenue\", 2 },\n        { \"Media Incremental Revenue\", 3 }\n    }\n)"
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "KPI_Metadata",
+                                     "lineageTag":  "8a07d638-0b60-4a44-bfce-a680714a7051",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Metric",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Metric",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "53813b53-22cb-4612-bfc4-7c1d813a27d9"
+                                                     },
+                                                     {
+                                                         "name":  "Business Meaning",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Business Meaning",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "d9ebf83b-7430-4806-89c2-36dd7d7f0a33"
+                                                     },
+                                                     {
+                                                         "name":  "DAX Logic",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "DAX Logic",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "abfd1a5d-e42c-4686-b48d-16d785f5766c"
+                                                     },
+                                                     {
+                                                         "name":  "Interpretation",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Interpretation",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "95d0d17f-ed6e-401a-b8d9-b898f16be1e7"
+                                                     },
+                                                     {
+                                                         "name":  "Decision Usage",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Decision Usage",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "aaa4998b-a770-4c17-97c1-8ab2dd692081"
+                                                     },
+                                                     {
+                                                         "name":  "Category",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Category",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "4e3b30dc-26a0-4fdf-ad43-6716742e3f07"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "KPI_Metadata",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "m",
+                                                                           "expression":  [
+                                                                                              "let",
+                                                                                              "    Source = #table(",
+                                                                                              "        type table [",
+                                                                                              "            Metric = text,",
+                                                                                              "            #\"Business Meaning\" = text,",
+                                                                                              "            #\"DAX Logic\" = text,",
+                                                                                              "            Interpretation = text,",
+                                                                                              "            #\"Decision Usage\" = text,",
+                                                                                              "            Category = text",
+                                                                                              "        ],",
+                                                                                              "        {",
+                                                                                              "            {",
+                                                                                              "                \"Total Revenue\",",
+                                                                                              "                \"Revenue generated during the selected period.\",",
+                                                                                              "                \"[Total Revenue] = SUM(Predictions[Total_Sales])\",",
+                                                                                              "                \"Observed sales across the selected dates and DMAs.\",",
+                                                                                              "                \"Use as the business outcome and context for all contribution and lift metrics.\",",
+                                                                                              "                \"Revenue\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Predicted Revenue\",",
+                                                                                              "                \"Revenue predicted by the OLS model.\",",
+                                                                                              "                \"[Predicted Revenue] = SUM(Predictions[Predicted Value])\",",
+                                                                                              "                \"Model estimate of revenue for the selected period.\",",
+                                                                                              "                \"Compare with Total Revenue to monitor model fit.\",",
+                                                                                              "                \"Model\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Prediction Accuracy\",",
+                                                                                              "                \"One minus absolute revenue error divided by actual revenue.\",",
+                                                                                              "                \"1 - DIVIDE(ABS([Total Revenue]-[Predicted Revenue]),[Total Revenue])\",",
+                                                                                              "                \"Higher is closer; may be below zero when the model error exceeds actual revenue.\",",
+                                                                                              "                \"Use as a directional model-fit check, not as a causal-validation statistic.\",",
+                                                                                              "                \"Model\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Media Spend\",",
+                                                                                              "                \"Total investment across the five paid media channels.\",",
+                                                                                              "                \"[Total Media Spend] = SUM(Fact_ChannelSpend[Spend])\",",
+                                                                                              "                \"Total selected-period media outlay.\",",
+                                                                                              "                \"Use to understand investment scale and spend mix.\",",
+                                                                                              "                \"Spend\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Media Incremental Revenue\",",
+                                                                                              "                \"Revenue attributed to paid media by spend times its OLS coefficient.\",",
+                                                                                              "                \"[Media Incremental Revenue] = SUM of five channel incremental revenue measures\",",
+                                                                                              "                \"Directional model-attributed revenue from paid media.\",",
+                                                                                              "                \"Use to compare modeled paid-media impact with revenue and spend.\",",
+                                                                                              "                \"Contribution\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Feature Display Revenue\",",
+                                                                                              "                \"Revenue attributed to merchandising using ACV times its OLS coefficient.\",",
+                                                                                              "                \"[Feature Display Revenue] = SUMX(Predictions,[Feature \u0026 Display ACV]*[coef_Avg_Feature_\u0026_Display_ACV])\",",
+                                                                                              "                \"Directional model-attributed merchandising contribution.\",",
+                                                                                              "                \"Use to distinguish merchandising contribution from media and baseline.\",",
+                                                                                              "                \"Contribution\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Baseline Revenue\",",
+                                                                                              "                \"Actual revenue after subtracting media and feature/display attributed revenue.\",",
+                                                                                              "                \"[Baseline Revenue] = [Total Revenue]-[Media Incremental Revenue]-[Feature Display Revenue]\",",
+                                                                                              "                \"Residual organic and structural demand under this POC definition.\",",
+                                                                                              "                \"Use to contextualize attributed contribution; it is not a separately validated causal estimate.\",",
+                                                                                              "                \"Contribution\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Baseline Share\",",
+                                                                                              "                \"Baseline revenue as a percentage of total revenue.\",",
+                                                                                              "                \"[Baseline Share %] = DIVIDE([Baseline Revenue],[Total Revenue])\",",
+                                                                                              "                \"Share of observed revenue assigned to baseline.\",",
+                                                                                              "                \"Use to understand the relative size of non-media contribution.\",",
+                                                                                              "                \"Contribution\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"ROI\",",
+                                                                                              "                \"Incremental revenue divided by channel spend.\",",
+                                                                                              "                \"[Channel ROI] = DIVIDE([Incremental Revenue],[Channel Spend])\",",
+                                                                                              "                \"Modeled incremental revenue for each dollar spent.\",",
+                                                                                              "                \"Compare channels directionally; use the stated model assumptions.\",",
+                                                                                              "                \"ROI\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Contribution %\",",
+                                                                                              "                \"Incremental revenue as a percentage of total revenue.\",",
+                                                                                              "                \"[Channel Contribution %] = DIVIDE([Incremental Revenue],[Total Revenue])\",",
+                                                                                              "                \"Share of company revenue attributed to the selected channel.\",",
+                                                                                              "                \"Use to compare channel scale of contribution.\",",
+                                                                                              "                \"Contribution\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Marginal Revenue\",",
+                                                                                              "                \"Expected incremental revenue for an additional $1,000 investment.\",",
+                                                                                              "                \"[Revenue per $1,000] = [Channel ROI]*1000\",",
+                                                                                              "                \"Directional revenue estimate at the constant modeled return.\",",
+                                                                                              "                \"Use to compare equal-sized hypothetical investments across channels.\",",
+                                                                                              "                \"Scenario\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Revenue Lift %\",",
+                                                                                              "                \"Expected revenue impact from additional budget divided by current revenue.\",",
+                                                                                              "                \"[Revenue Lift %] = DIVIDE([Expected Revenue Impact],[Total Revenue])\",",
+                                                                                              "                \"Scenario impact as a proportion of selected-period revenue.\",",
+                                                                                              "                \"Use to size a scenario relative to current revenue.\",",
+                                                                                              "                \"Scenario\"",
+                                                                                              "            },",
+                                                                                              "            {",
+                                                                                              "                \"Net Gain\",",
+                                                                                              "                \"Expected revenue impact less the additional budget.\",",
+                                                                                              "                \"[Net Gain] = [Expected Revenue Impact]-[Additional Budget Value]\",",
+                                                                                              "                \"Modeled incremental revenue after subtracting the investment amount.\",",
+                                                                                              "                \"Use as a directional gross-return-minus-spend scenario metric.\",",
+                                                                                              "                \"Scenario\"",
+                                                                                              "            }",
+                                                                                              "        }",
+                                                                                              "    )",
+                                                                                              "in",
+                                                                                              "    Source"
+                                                                                          ]
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Model_Assumptions",
+                                     "lineageTag":  "4b5704b1-d75d-4abf-844e-d2f0bba73517",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Assumption",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Assumption",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "2f45bcc0-13ec-459f-84b2-27143d6f7312"
+                                                     },
+                                                     {
+                                                         "name":  "Statement",
+                                                         "dataType":  "string",
+                                                         "sourceColumn":  "Statement",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "d8e6e499-9b2c-4050-9f8c-7ef37445d242"
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Model_Assumptions",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "DATATABLE (\n    \"Assumption\", STRING,\n    \"Statement\", STRING,\n    {\n        { \"Dataset\", \"Synthetic dataset used for proof of concept.\" },\n        { \"Model\", \"OLS model is linear.\" },\n        { \"Adstock\", \"No adstock applied.\" },\n        { \"Saturation\", \"No saturation applied.\" },\n        { \"ROI\", \"ROI equals the model coefficient.\" },\n        { \"Scenario\", \"Scenario planner assumes constant marginal return.\" },\n        { \"Use\", \"Results are directional and suitable for POC use.\" }\n    }\n)"
+                                                                       }
+                                                        }
+                                                    ]
+                                 },
+                                 {
+                                     "name":  "Metrics",
+                                     "lineageTag":  "00d8f691-855c-4ed7-a427-b52cd50e59fc",
+                                     "columns":  [
+                                                     {
+                                                         "name":  "Placeholder",
+                                                         "dataType":  "int64",
+                                                         "sourceColumn":  "Placeholder",
+                                                         "summarizeBy":  "none",
+                                                         "lineageTag":  "065f05e5-0220-4397-b4ea-58529252a560",
+                                                         "isHidden":  true
+                                                     }
+                                                 ],
+                                     "partitions":  [
+                                                        {
+                                                            "name":  "Metrics",
+                                                            "mode":  "import",
+                                                            "source":  {
+                                                                           "type":  "calculated",
+                                                                           "expression":  "DATATABLE ( \"Placeholder\", INTEGER, { { 1 } } )"
+                                                                       }
+                                                        }
+                                                    ],
+                                     "measures":  [
+                                                      {
+                                                          "name":  "Total Revenue",
+                                                          "expression":  "SUM ( Predictions[Total_Sales] )",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "4a0d0a83-2dd0-4f63-8b4e-e4adf894c7ba",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Predicted Revenue",
+                                                          "expression":  "SUM ( Predictions[Predicted Value] )",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "43ffe9c2-233d-4e27-b87b-5fc00946130f",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Total Media Spend",
+                                                          "expression":  "SUM ( Fact_ChannelSpend[Spend] )",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "15ad82f9-6144-4be1-b282-0014270e6410",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Prediction Accuracy %",
+                                                          "expression":  "1\n    - DIVIDE (\n        ABS ( [Total Revenue] - [Predicted Revenue] ),\n        [Total Revenue]\n    )",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "7fbacdae-73c7-4e7c-aa73-d53e1cb7895e",
+                                                          "formatString":  "0.0%;(0.0%);-"
+                                                      },
+                                                      {
+                                                          "name":  "Meta Incremental Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[Meta Spend] * Predictions[coef_Total_Meta_Spend]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "97473134-7b08-4254-9ed9-a71b5a1865d8",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Google Incremental Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[Google Search Spend]\n        * Predictions[coef_Total_Google_Search_Spend]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "aa6bb647-3f08-494c-8ff1-3a4f46db902a",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "YouTube Incremental Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[YouTube Spend] * Predictions[coef_Total_Youtube_Spend]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "a54d84ea-8063-48d2-a243-195b475395e9",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Amazon Incremental Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[Amazon Spend] * Predictions[coef_Total_Amazon_Spend]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "a64a21b5-66ba-4d6f-a7b3-c4a0972bd3de",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "TV Incremental Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[Linear TV Spend]\n        * Predictions[coef_Total_Linear_TV_Spend]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "f95ad0f4-71a0-4495-8b80-4300a336ceb5",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Media Incremental Revenue",
+                                                          "expression":  "[Meta Incremental Revenue]\n    + [Google Incremental Revenue]\n    + [YouTube Incremental Revenue]\n    + [Amazon Incremental Revenue]\n    + [TV Incremental Revenue]",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "f8b1517c-a95b-4819-8516-08f10690945a",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Feature Display Revenue",
+                                                          "expression":  "SUMX (\n    Predictions,\n    Predictions[Feature \u0026 Display ACV]\n        * Predictions[coef_Avg_Feature_\u0026_Display_ACV]\n)",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "1b9f72e8-d3ee-4c03-96fc-e6aabe7653fb",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Baseline Revenue",
+                                                          "expression":  "[Total Revenue] - [Media Incremental Revenue] - [Feature Display Revenue]",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "ab2c02c4-0046-4169-ba01-e4091008ad11",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Baseline Share %",
+                                                          "expression":  "DIVIDE ( [Baseline Revenue], [Total Revenue] )",
+                                                          "displayFolder":  "01 Revenue",
+                                                          "lineageTag":  "6a5efd32-26dc-40a0-90aa-3dfea976cdfa",
+                                                          "formatString":  "0.0%;(0.0%);-"
+                                                      },
+                                                      {
+                                                          "name":  "Media Contribution %",
+                                                          "expression":  "DIVIDE ( [Media Incremental Revenue], [Total Revenue] )",
+                                                          "displayFolder":  "02 Contribution",
+                                                          "lineageTag":  "01ef26cb-b8ec-4408-a9e1-938a1fb7261a",
+                                                          "formatString":  "0.0%;(0.0%);-"
+                                                      },
+                                                      {
+                                                          "name":  "Incremental Revenue",
+                                                          "expression":  "SWITCH (\n    SELECTEDVALUE ( Dim_Channel[Channel] ),\n    \"Meta\", [Meta Incremental Revenue],\n    \"Google Search\", [Google Incremental Revenue],\n    \"Amazon\", [Amazon Incremental Revenue],\n    \"YouTube\", [YouTube Incremental Revenue],\n    \"Linear TV\", [TV Incremental Revenue],\n    BLANK ()\n)",
+                                                          "displayFolder":  "02 Contribution",
+                                                          "lineageTag":  "79c1259e-d5f7-4d3c-9aac-86a057dd0780",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Channel Contribution %",
+                                                          "expression":  "DIVIDE ( [Incremental Revenue], [Total Revenue] )",
+                                                          "displayFolder":  "02 Contribution",
+                                                          "lineageTag":  "1f4b472a-7ec2-43a7-9fd1-86671026e6c3",
+                                                          "formatString":  "0.0%;(0.0%);-"
+                                                      },
+                                                      {
+                                                          "name":  "Revenue Bridge Value",
+                                                          "expression":  "SWITCH (\n    SELECTEDVALUE ( Revenue_Bridge[Component] ),\n    \"Baseline Revenue\", [Baseline Revenue],\n    \"Feature Display Revenue\", [Feature Display Revenue],\n    \"Media Incremental Revenue\", [Media Incremental Revenue],\n    BLANK ()\n)",
+                                                          "displayFolder":  "02 Contribution",
+                                                          "lineageTag":  "2033c567-4aca-4c95-b0cb-6fe4fe7bfc0b",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Channel Spend",
+                                                          "expression":  "CALCULATE (\n    SUM ( Fact_ChannelSpend[Spend] ),\n    TREATAS ( VALUES ( Dim_Channel[Channel] ), Fact_ChannelSpend[Channel] )\n)",
+                                                          "displayFolder":  "03 ROI",
+                                                          "lineageTag":  "920ad669-748a-4db4-a3f5-4a69edd1de38",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Selected Channel ROI",
+                                                          "expression":  "MAX ( Dim_Channel[ROI_Coefficient] )",
+                                                          "displayFolder":  "03 ROI",
+                                                          "lineageTag":  "9883b381-4afb-4eb3-a41c-d1024254d6bf",
+                                                          "formatString":  "0.00"
+                                                      },
+                                                      {
+                                                          "name":  "Channel ROI",
+                                                          "expression":  "DIVIDE ( [Incremental Revenue], [Channel Spend] )",
+                                                          "displayFolder":  "03 ROI",
+                                                          "lineageTag":  "0e22cb3c-7f3c-4ebf-9618-fdf1147917fc",
+                                                          "formatString":  "0.00"
+                                                      },
+                                                      {
+                                                          "name":  "Additional Budget Value",
+                                                          "expression":  "SELECTEDVALUE ( AdditionalBudget[Additional Budget], 100000 )",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "fe64fe3c-c092-41f3-9508-472a7de59113"
+                                                      },
+                                                      {
+                                                          "name":  "Selected ROI",
+                                                          "expression":  "SWITCH (\n    SELECTEDVALUE ( InvestmentChannel[Channel] ),\n    \"Google Search\", 2.20726772,\n    \"Meta\", 1.10886205,\n    \"Amazon\", 1.31862620,\n    \"YouTube\", 0.54749233,\n    \"Linear TV\", 0.41209042,\n    BLANK ()\n)",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "6d7cfd99-257a-4dfa-8b22-b8325e67900b",
+                                                          "formatString":  "0.00"
+                                                      },
+                                                      {
+                                                          "name":  "Expected Revenue Impact",
+                                                          "expression":  "[Additional Budget Value] * [Selected ROI]",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "8e0026cb-7c67-48c9-a304-e7ec13f94a08",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Net Gain",
+                                                          "expression":  "[Expected Revenue Impact] - [Additional Budget Value]",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "f3880f36-0969-454c-aaa8-c465074fb161",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "Revenue Lift %",
+                                                          "expression":  "DIVIDE ( [Expected Revenue Impact], [Total Revenue] )",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "247a657a-df40-4c2f-bcf6-8386ae09f190",
+                                                          "formatString":  "0.0%;(0.0%);-"
+                                                      },
+                                                      {
+                                                          "name":  "Revenue per $1,000",
+                                                          "expression":  "[Channel ROI] * 1000",
+                                                          "displayFolder":  "04 What If",
+                                                          "lineageTag":  "bf6dab9a-cd82-480a-bec6-119a55ff3c63",
+                                                          "formatString":  "$#,0;($#,0);-"
+                                                      },
+                                                      {
+                                                          "name":  "ROI Rank",
+                                                          "expression":  "RANKX (\n    ALL ( Dim_Channel[Channel] ),\n    [Channel ROI],\n    ,\n    DESC,\n    DENSE\n)",
+                                                          "displayFolder":  "05 Rankings",
+                                                          "lineageTag":  "c371720f-abe7-49b2-8d70-e9eb9e9d9f89",
+                                                          "formatString":  "0"
+                                                      },
+                                                      {
+                                                          "name":  "Best ROI Channel",
+                                                          "expression":  "VAR RankedChannels =\n    ADDCOLUMNS (\n        ALL ( Dim_Channel[Channel] ),\n        \"__ROI\", CALCULATE ( [Channel ROI] )\n    )\nVAR BestChannel =\n    TOPN (\n        1,\n        RankedChannels,\n        [__ROI], DESC,\n        Dim_Channel[Channel], ASC\n    )\nRETURN\n    CONCATENATEX ( BestChannel, Dim_Channel[Channel], \", \" )",
+                                                          "displayFolder":  "05 Rankings",
+                                                          "lineageTag":  "8fbc14f7-fa8b-414e-8e32-a8d1bbc28b6a"
+                                                      },
+                                                      {
+                                                          "name":  "Worst ROI Channel",
+                                                          "expression":  "VAR RankedChannels =\n    ADDCOLUMNS (\n        ALL ( Dim_Channel[Channel] ),\n        \"__ROI\", CALCULATE ( [Channel ROI] )\n    )\nVAR WorstChannel =\n    TOPN (\n        1,\n        RankedChannels,\n        [__ROI], ASC,\n        Dim_Channel[Channel], ASC\n    )\nRETURN\n    CONCATENATEX ( WorstChannel, Dim_Channel[Channel], \", \" )",
+                                                          "displayFolder":  "05 Rankings",
+                                                          "lineageTag":  "46f3c382-f976-4d57-b6ef-3e62e352f185"
+                                                      },
+                                                      {
+                                                          "name":  "Investment Recommendation",
+                                                          "expression":  "VAR CurrentROI = [Channel ROI]\nRETURN\n    SWITCH (\n        TRUE (),\n        ISBLANK ( CurrentROI ), BLANK (),\n        CurrentROI \u003e 1.5, \"Scale\",\n        CurrentROI \u003e= 1.0, \"Increase\",\n        CurrentROI \u003e= 0.75, \"Maintain\",\n        \"Review\"\n    )",
+                                                          "displayFolder":  "05 Rankings",
+                                                          "lineageTag":  "b4956ebb-ad55-477e-b477-795b3f6af653"
+                                                      },
+                                                      {
+                                                          "name":  "Executive Narrative",
+                                                          "expression":  "VAR RevenueText = FORMAT ( [Total Revenue], \"$#,##0\" )\nVAR MediaShareText = FORMAT ( [Media Contribution %], \"0.0%\" )\nVAR BaselineShareText = FORMAT ( [Baseline Share %], \"0.0%\" )\nVAR BestChannel = [Best ROI Channel]\nRETURN\n    \"Total revenue was \"\n        \u0026 RevenueText\n        \u0026 \". Media contributed \"\n        \u0026 MediaShareText\n        \u0026 \" of revenue. The highest-ROI channel was \"\n        \u0026 COALESCE ( BestChannel, \"not available\" )\n        \u0026 \"; baseline represented \"\n        \u0026 BaselineShareText\n        \u0026 \".\"",
+                                                          "displayFolder":  "06 Narratives",
+                                                          "lineageTag":  "1a411bd1-8c83-4ad6-b580-59c128de5524"
+                                                      }
+                                                  ]
+                                 }
+                             ],
+                  "relationships":  [
+                                        {
+                                            "name":  "Predictions_Date_to_Dim_Date",
+                                            "fromTable":  "Predictions",
+                                            "fromColumn":  "Date",
+                                            "toTable":  "Dim_Date",
+                                            "toColumn":  "Date",
+                                            "crossFilteringBehavior":  "oneDirection",
+                                            "fromCardinality":  "many",
+                                            "toCardinality":  "one",
+                                            "isActive":  true
+                                        },
+                                        {
+                                            "name":  "Fact_ChannelSpend_Date_to_Dim_Date",
+                                            "fromTable":  "Fact_ChannelSpend",
+                                            "fromColumn":  "Date",
+                                            "toTable":  "Dim_Date",
+                                            "toColumn":  "Date",
+                                            "crossFilteringBehavior":  "oneDirection",
+                                            "fromCardinality":  "many",
+                                            "toCardinality":  "one",
+                                            "isActive":  true
+                                        },
+                                        {
+                                            "name":  "Predictions_DMA_to_Dim_DMA",
+                                            "fromTable":  "Predictions",
+                                            "fromColumn":  "DMA",
+                                            "toTable":  "Dim_DMA",
+                                            "toColumn":  "DMA",
+                                            "crossFilteringBehavior":  "oneDirection",
+                                            "fromCardinality":  "many",
+                                            "toCardinality":  "one",
+                                            "isActive":  true
+                                        },
+                                        {
+                                            "name":  "Fact_ChannelSpend_DMA_to_Dim_DMA",
+                                            "fromTable":  "Fact_ChannelSpend",
+                                            "fromColumn":  "DMA",
+                                            "toTable":  "Dim_DMA",
+                                            "toColumn":  "DMA",
+                                            "crossFilteringBehavior":  "oneDirection",
+                                            "fromCardinality":  "many",
+                                            "toCardinality":  "one",
+                                            "isActive":  true
+                                        }
+                                    ],
+                  "annotations":  [
+                                      {
+                                          "name":  "__PBI_TimeIntelligenceEnabled",
+                                          "value":  "0"
+                                      }
+                                  ]
+              }
+}

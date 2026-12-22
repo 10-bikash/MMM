@@ -1,0 +1,16 @@
+-- Create these as measures in the Metrics table; Display Folder: 03 ROI.
+-- Format Channel Spend, Channel ROI, and Selected Channel ROI as appropriate
+-- currency/decimal values (ROI as 0.00x or 0.00).
+
+Channel Spend =
+CALCULATE (
+    SUM ( Fact_ChannelSpend[Spend] ),
+    TREATAS ( VALUES ( Dim_Channel[Channel] ), Fact_ChannelSpend[Channel] )
+)
+
+Selected Channel ROI =
+MAX ( Dim_Channel[ROI_Coefficient] )
+
+Channel ROI =
+DIVIDE ( [Incremental Revenue], [Channel Spend] )
+

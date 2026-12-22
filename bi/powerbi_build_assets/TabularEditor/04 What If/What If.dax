@@ -1,0 +1,29 @@
+-- Create these as measures in the Metrics table; Display Folder: 04 What If.
+-- Format monetary measures as currency and Revenue Lift % as a percentage.
+
+Additional Budget Value =
+SELECTEDVALUE ( AdditionalBudget[Additional Budget], 100000 )
+
+Selected ROI =
+SWITCH (
+    SELECTEDVALUE ( InvestmentChannel[Channel] ),
+    "Google Search", 2.20726772,
+    "Meta", 1.10886205,
+    "Amazon", 1.31862620,
+    "YouTube", 0.54749233,
+    "Linear TV", 0.41209042,
+    BLANK ()
+)
+
+Expected Revenue Impact =
+[Additional Budget Value] * [Selected ROI]
+
+Net Gain =
+[Expected Revenue Impact] - [Additional Budget Value]
+
+Revenue Lift % =
+DIVIDE ( [Expected Revenue Impact], [Total Revenue] )
+
+Revenue per $1,000 =
+[Channel ROI] * 1000
+
